@@ -310,11 +310,14 @@ changement. Le pilote UART de l'ESP-IDF alloue ce tampon sur le tas.
 
 ## Version ESPHome
 
-Compilé et flashé avec **2026.10.2** depuis le 05/11/2026 à 15:17
-(`sw_version` relevé dans Home Assistant le 08/11 ; l'ESP Growatt, en
-2026.10.2 aussi, a redémarré à la même minute). Ce flash n'avait pas été
-consigné ici. Serveur et dépôt étaient identiques au 08/11 : aucune
-modification de configuration.
+Compilé et flashé avec **2026.11.2** le 06/12/2026 à 09:19, sans
+modification de configuration ni avertissement nouveau (dépôt propre, seul
+reste l'avertissement `/update` du `web_server`). Les deux packs relus dans
+la minute qui suit.
+
+La 2026.11.1 avait été flashée le 01/12/2026 vers 10:25 (`sw_version` relevé
+dans Home Assistant le 06/12), sans être consignée ici. De même la 2026.10.2,
+le 05/11/2026 à 15:17, relevée le 08/11.
 
 | Version | Flashée le |
 |---|---|
@@ -324,6 +327,8 @@ modification de configuration.
 | 2026.10.0 | 23/10/2026 |
 | 2026.10.1 | 28/10/2026 |
 | 2026.10.2 | 05/11/2026 |
+| 2026.11.1 | 01/12/2026 |
+| 2026.11.2 | 06/12/2026 |
 
 Aucun composant `modbus` ici : les dépréciations de `command_throttle`, de
 `skip_updates` puis de `ModbusCommandItem` ne concernent que le montage
