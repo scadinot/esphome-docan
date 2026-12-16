@@ -310,10 +310,10 @@ changement. Le pilote UART de l'ESP-IDF alloue ce tampon sur le tas.
 
 ## Version ESPHome
 
-Compilé et flashé avec **2026.11.2** le 06/12/2026 à 09:19, sans
+Compilé et flashé avec **2026.11.3** le 16/12/2026 à 07:44, sans
 modification de configuration ni avertissement nouveau (dépôt propre, seul
 reste l'avertissement `/update` du `web_server`). Les deux packs relus dans
-la minute qui suit.
+la minute qui suit. Même chose pour la 2026.11.2, le 06/12/2026 à 09:19.
 
 La 2026.11.1 avait été flashée le 01/12/2026 vers 10:25 (`sw_version` relevé
 dans Home Assistant le 06/12), sans être consignée ici. De même la 2026.10.2,
@@ -329,6 +329,7 @@ le 05/11/2026 à 15:17, relevée le 08/11.
 | 2026.10.2 | 05/11/2026 |
 | 2026.11.1 | 01/12/2026 |
 | 2026.11.2 | 06/12/2026 |
+| 2026.11.3 | 16/12/2026 |
 
 Aucun composant `modbus` ici : les dépréciations de `command_throttle`, de
 `skip_updates` puis de `ModbusCommandItem` ne concernent que le montage
